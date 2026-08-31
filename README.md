@@ -1,3 +1,5 @@
+
+
 # GPX to Tacx Workout Converter
 
 This project provides a web application that can take a GPS track recording and transform it into a free Tacx workout.
@@ -9,6 +11,8 @@ To install all dependencies and build the web application, simply run `yarn inst
 You might need to serve the application via installing `yarn global add http-server` and running `http-server .`
 
 Now you will be able to access the application at http://localhost:8080/
+
+Before converting a GPX file, enter your Tacx token in the Tacx Token field.
 
 ## Conversion Process
 
